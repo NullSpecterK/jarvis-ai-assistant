@@ -1,7 +1,6 @@
 # Jarvis IA — Automação de Desktop
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Python · Agentes de IA · Automação  
+**Categoria:** Python · Agentes de IA · Automação
 **Status:** Protótipo experimental
 
 ## Visão geral
@@ -26,5 +25,3 @@ Experimento de assistente virtual que combina um agente de IA com automação de
 ## Segurança e execução
 
 O código original está em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). Execute apenas em um computador de teste ou ambiente controlado, com atenção às ações solicitadas: automação pode clicar, digitar e acessar dispositivos locais. Revise as ferramentas habilitadas antes de permitir qualquer ação automatizada.
-
-© 2026 Kaiky Yoshio Ono Marins.

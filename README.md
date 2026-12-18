@@ -25,23 +25,4 @@
 
 **Ver estudo de caso — apresentação sem aplicativo executável:** [jarvis-ia-delta.vercel.app](https://jarvis-ia-delta.vercel.app/)
 
-Experimento de assistente virtual que combina um agente de IA com automação de desktop. O código demonstra funções para clicar, digitar texto, abrir aplicativos do Windows, iniciar a câmera e salvar uma captura de tela.
-
-## Ações demonstradas
-
-- Automação de mouse e teclado com PyAutoGUI.
-- Abertura do Bloco de Notas e da aplicação Câmera.
-- Captura de tela local.
-- Encaminhamento de tarefas ao agente por meio de ferramentas Python.
-
-## Tecnologias
-
-- Python
-- PyAutoGUI
-- Agno
-- SDK compatível com OpenAI
-- NVIDIA NIM
-
-## Segurança e execução
-
-O código original está em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). Execute apenas em um computador de teste ou ambiente controlado, com atenção às ações solicitadas: automação pode clicar, digitar e acessar dispositivos locais. Revise as ferramentas habilitadas antes de permitir qualquer ação automatizada.
+Estudo de consentimento para automação local. O exemplo em MATERIAL-ORIGINAL.txt simula as ações por padrão, sem acessar câmera, tela, teclado ou mouse. Uma integração real precisaria fornecer o adaptador de dispositivo e a prévia local. Cada ação exige autorização individual, e os arquivos temporários são removidos ao encerrar a prévia. O projeto não distribui um assistente executável.
